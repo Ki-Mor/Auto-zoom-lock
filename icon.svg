@@ -1,0 +1,14 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <!-- Loupe -->
+  <circle cx="60" cy="60" r="35" fill="#ffffff" stroke="#333" stroke-width="4"/>
+  <line x1="82" y1="82" x2="110" y2="110" stroke="#333" stroke-width="6" stroke-linecap="round"/>
+  
+  <!-- Cible -->
+  <circle cx="60" cy="60" r="25" stroke="#d00" stroke-width="2" fill="none"/>
+  <circle cx="60" cy="60" r="15" stroke="#d00" stroke-width="2" fill="none"/>
+  <circle cx="60" cy="60" r="5" fill="#d00"/>
+
+  <!-- Croix de visée -->
+  <line x1="60" y1="35" x2="60" y2="85" stroke="#d00" stroke-width="1"/>
+  <line x1="35" y1="60" x2="85" y2="60" stroke="#d00" stroke-width="1"/>
+</svg>
